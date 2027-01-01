@@ -1,0 +1,36 @@
+PRODUCT NAME
+Dustin Balen
+
+SHORT DESCRIPTION
+Aim fast, hit flying bird targets and master five scenic arcade stages.
+
+FULL DESCRIPTION
+Test your aim and reflexes in Dustin Balen, a lightweight single-player arcade game. Track colorful flying birds, earn points for accurate shots, and clear each stage before the timer runs out. Gold birds give double base points, while hit streaks increase your bonus.
+
+Take on five distinct landscapes with increasingly fast-moving targets. Play with your mouse, touchscreen or keyboard. Challenge your personal high score and enjoy the game offline after its initial load where supported.
+
+FEATURES
+• Five progressively challenging stages
+• Gold bonus targets and hit streaks
+• Mouse, touch and keyboard controls
+• Local high score and sound settings
+• Offline play after initial cache setup
+• No ads, accounts or in-app purchases
+
+SUGGESTED CATEGORY
+Games / Action & adventure or Arcade (choose the available appropriate category in Partner Center)
+
+SUGGESTED SEARCH TERMS
+arcade, aim, reflex, bird targets, shooting, offline, quick game
+
+CONTENT INFORMATION FOR RATING QUESTIONNAIRE
+Stylized cartoon bird targets disappear in a brief particle effect when hit. There is no blood, gore, depicted firearm, chat, advertising, purchases or online multiplayer. Answer the actual content-rating questionnaire truthfully.
+
+PRIVACY POLICY URL
+https://YOUR-GITHUB-NAME.github.io/dustin-balen/privacy.html
+
+PUBLISHER SUPPORT
+Use your real support email or support URL in Partner Center.
+
+SCREENSHOTS
+Capture actual screenshots of the main menu and active gameplay at the published HTTPS game URL. Do not use mockups or screenshots from unrelated games.

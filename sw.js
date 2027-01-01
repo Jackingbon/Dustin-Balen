@@ -1,7 +1,7 @@
 'use strict';
-const CACHE = 'dustin-balen-v1.0.0';
+const CACHE = 'dustin-balen-v1.0.1';
 const BASE = new URL('./', self.location.href);
-const FILES = ['./','./index.html','./styles.css','./game.js','./manifest.webmanifest','./privacy.html','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable.png'];
+const FILES = ['./','./index.html','./styles.css','./game.js','./manifest.webmanifest','./privacy.html','./icon-192.png','./icon-512.png','./icon-maskable.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new URL(path,BASE).href))).then(()=>self.skipWaiting()));
 });
